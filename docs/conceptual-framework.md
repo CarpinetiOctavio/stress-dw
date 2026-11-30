@@ -107,14 +107,14 @@ Indicators 14–16 were finalized in [ADR-0003](decisions/0003-redefine-indicato
 
 ## 7. Threats to validity
 
-This section is provisional while checks it depends on are pending; the status of each check is in the [audit table](audit/legacy-audit.md#checks).
+The status of each check this section depends on is in the [audit table](audit/legacy-audit.md#checks).
 
 - **Self-report only**, across every variable used here — common-method bias, no independent verification of any item.
 - **Cross-sectional.** No causal or temporal claim is possible from this data.
 - **Undocumented provenance.** No population can be named or assumed (ADR-0001, P1–P3, P6).
-- **H1 and H3** (stated in [ADR-0001, Hypotheses](decisions/0001-position-as-portfolio-project.md#hypotheses-not-findings); their checks and the status of each in the [audit table](audit/legacy-audit.md#checks)). If the file combines an OSMI-type source with a second source — plausibly RHMCD-20 (H3) — any association between the source-described columns and the symptom columns would be an artifact of merging two unrelated files, not a real relationship. This would undermine any cross-tabulation the new pipeline computes across those [two column groups](decisions/log/LOG-040-h1-column-groups.md), not just the indicators already flagged.
+- **H1 and H3** (stated in [ADR-0001, Hypotheses](decisions/0001-position-as-portfolio-project.md#hypotheses-not-findings); their checks and the status of each in the [audit table](audit/legacy-audit.md#checks)). The symptom columns match RHMCD-20 (A10), and the file is read as two sources joined ([reading branch](audit/legacy-audit.md#reading-branch)): an association between the [two column groups](decisions/log/LOG-040-h1-column-groups.md) shows how the sources were combined, not a relationship among respondents. This applies to any cross-tabulation the new pipeline computes across those groups, not just the indicators already flagged.
 - **The convergence threshold** of the legacy flag `Indicador_Inferido_Estrés`, carried into `symptom_cluster`: see the [validity caveat](specification/definitions.md#symptom_cluster).
-- **Fan-out in `Dim_Sintomas` (F1).** The rebuild's dimensions follow the [dimension grain rule](specification/definitions.md#dimension-grain-rule), and checks C1 and C2 pass ([closure record](audit/phase4-closure.md#4-acceptance-checks-c1c11)). The legacy's own fan-out is still unquantified (A2, status in the [audit table](audit/legacy-audit.md#checks)), so a legacy indicator compared with a newly computed one may carry it.
+- **Fan-out in `Dim_Sintomas` (F1).** The rebuild's dimensions follow the [dimension grain rule](specification/definitions.md#dimension-grain-rule), and checks C1 and C2 pass ([closure record](audit/phase4-closure.md#4-acceptance-checks-c1c11)). The legacy's own fan-out is measured by A2 (result in the [audit table](audit/legacy-audit.md#checks)), so a legacy indicator compared with a newly computed one may carry it.
 
 ## 8. References
 
