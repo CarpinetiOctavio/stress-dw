@@ -10,7 +10,7 @@ How the evaluation was fixed before its results were seen, and where the method 
 
 ## Where the method overreached
 
-A rule whose verdict changed no correspondence verdict was revised after every audit reading, and the whole phase took effort out of proportion to the one document it fixed ([scope and proportion](../audit/lessons/scope-and-proportion.md); LSN-014, LSN-015). Analogy: [parsimony](../concept-transfers/parsimony.md).
+A rule whose verdict changed no correspondence verdict was revised after every audit reading, and the whole phase took effort out of proportion to the one document it fixed ([scope and proportion](../audit/lessons/scope-and-proportion.md); LSN-014, LSN-015). Analogy: [parsimony](../concept-transfers/parsimony.md). The documentation was coupled: one result recorded in its home left four other documents stale, and one pull request changed 40 files without changing a decision (LSN-016).
 
 ## In the first person
 
