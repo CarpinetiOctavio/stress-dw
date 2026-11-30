@@ -74,7 +74,7 @@ Every decision record is indexed in [`decisions/README.md`](../decisions/README.
 
 **Reporting layer.** Not built. Whether a cell flagged by `low_n` is shown or hidden is a decision assigned to the reporting layer, not made here ([`patterns.md`](../specification/patterns.md#reporting-rules)). The cross-column-group caveat carries the same deferral: which columns count as "described by the source" depends on [conceptual framework, section 7](../conceptual-framework.md#7-threats-to-validity) and on checks A5, A6, and A10 below, so the caveat's presentation is left to the reporting layer as well.
 
-**Legacy-audit checks still Pending.** [`legacy-audit.md`](legacy-audit.md) has the status, method and result of each.
+**Legacy-audit checks Pending at closure.** [`legacy-audit.md`](legacy-audit.md) has the status, method and result of each.
 
 | Check | Effect on this rebuild |
 |-------|------------------------|
